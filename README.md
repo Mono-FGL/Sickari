@@ -21,7 +21,7 @@ Sickari is an experimental puzzle game featuring multiple levels with mathematic
 
 All you have to do is run the Main Menu (`MainMenu.mlapp`), everything stems off of that. As of now, you cannot run individual levels without the gameEngine.
 
-> Note: Completing Level 3 may trigger automatic window closing before loading Level 4. This depends on your hardware and will close all windows automatically (confirmed on MacBook and PC). Patience is king.
+> Note: Completing Level 3 may trigger automatic window closing before loading Level 4. This depends on your hardware and will close all windows automatically (confirmed on MacBook). Patience is king.
 
 ## Answer Keys & Hints
 
@@ -32,7 +32,3 @@ See [`Answer Key Sickari.Mat.txt`](./Answer%20Key%20Sickari.Mat.txt) for complet
 - [@Mono-FGL](https://github.com/Mono-FGL) - Jacob Herr
 - Joey (collaborator)
 - Satoshi (collaborator)
-
-## License
-
-See LICENSE file if present in the repository.
