@@ -31,4 +31,4 @@ See [`Answer Key Sickari.Mat.txt`](./Answer%20Key%20Sickari.Mat.txt) for complet
 
 - [@Mono-FGL](https://github.com/Mono-FGL) - Jacob Herr
 - Joey (collaborator)
-- @Satoshi (collaborator)
+- Satoshi (collaborator)
