@@ -23,7 +23,7 @@ All you have to do is run the Main Menu (`MainMenu.mlapp`), everything stems off
 
 > Note: Completing Level 3 may trigger automatic window closing before loading Level 4. This depends on your hardware and will close all windows automatically (confirmed on MacBook). Patience is king.
 
-## Answer Keys & Hints
+## Answer Key
 
 See [`Answer Key Sickari.Mat.txt`](./Answer%20Key%20Sickari.Mat.txt) for complete solutions and hints for all levels, updated as of 14-Nov-2026.
 
