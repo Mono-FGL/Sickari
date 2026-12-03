@@ -1,0 +1,83 @@
+Updated: 14-Nov-2026 @ 23:45 :(
+========================================================================
+Level 1:
+
+16, 9, 3, 11
+Pick [hint: you have to remember the four above numbers to convert them via the cypher (A126Z)]
+Pickle
+6, 14 <-- The point has nothing to do with the graph, kinda misleading huh?
+5
+8
+CC 
+
+I don't think I need to explain any of these... Plus my answer checking technique is freakin' sick, man.
+
+========================================================================
+Level 2: 
+
+Obviously, you need a Fast Fourier Transform, which converts the signal from time domain to freq domain.
+Y = fft(x);
+After performing the FFT, you need the freq that corresponds to EACH FFT value...
+freq resolution = % \delta f = \frac{F_s}{N}, where F_s = sample rate of 256 and signal duration N gives 512.
+f = Fs * (0:floor(N/2)) / N;
+P_1 contains magnitude of single-sided freq spectrum
+f contains the corresponding freqs
+pks stores the magnitudes/modulus of detected peaks
+locs stores the freqs where those peaks occur.
+[pks, locs] = detectPeaks(P1, f);
+This may be pretty unfair, but this is just calling my inferFundamental() function
+f0 = inferFundamental(locs);
+
+my generateSignal function creates the signal and since f0 is 5,
+the second harmonic is going to be 10 Hz with an amplitude of 1.0,
+the third harmonic is going to be 15 Hz with an amplitude of 0.6,
+the fourth harmonic is going to be 20 Hz with an amplitude of 0.4, 
+the interference has a frequency of 7 Hz and an amplitude of 0.55,
+and the second bit of interference is 13 Hz with an ampl. of 0.3.
+10 = 2(5)
+15 = 3(5)
+20 = 4(5)
+thus, 5 is the missing fundamental.
+
+Answer Field: 5
+========================================================================
+Level 3:
+
+This level has some tolerance to its answers, but was made literally to be extremely easy.. The hardest part is to type in the answers while all the pop-ups happen
+Dr. Y is gonna hate me lol
+
+Note: once you complete level 3, depending on your hardware, will take some significant time to close all the windows (it will do it automatically, have confirmed with MacBook and PC) and load Level 4. Patience is king.
+
+2
+constant
+iteration
+Mandelbrot
+the fracture
+
+========================================================================
+Level 4:
+
+Incomprehensible
+mario
+none
+
+========================================================================
+Level 5:
+
+actually just figure it out, it's freakin' cool, man...
+
+========================================================================
+Level 6: 
+
+TRAPPIST-1
+Moore or Cristopher Moore 
+Inertia
+
+1.5108
+
+
+
+
+
+
+
